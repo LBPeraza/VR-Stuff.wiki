@@ -1,0 +1,3 @@
+"The Net" is a Virtual Reality game where you are tasked at performing the duties of an internet router. Specifically, you are placed in a room where you must route "packets" that appear at ports along the wall. You must also be careful of routing viruses! As a faithful router, you must minimize the number of packets you drop before someone performs the fatal "soft reset." 
+
+To see how the game is looking so far, check out [this video!](https://drive.google.com/file/d/0Bz3bqYZE0v1eQTJsa0poY3FxZUk/view?usp=sharing)!
